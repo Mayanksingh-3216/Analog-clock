@@ -1,0 +1,8 @@
+#container{
+    margin: auto;
+    border: 2px solid rgb(231, 12, 12);
+    height: 50vw;
+    width: 50vw;
+    background: url(clock.png)no-repeat;
+    background-size: 100%;
+}
